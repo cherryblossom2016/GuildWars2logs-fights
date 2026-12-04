@@ -1,0 +1,41 @@
+{
+  "colorPalette": "violet-purple",
+  "axiTheme": "glass",
+  "glass": true,
+  "glassSurfaces": true,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.25.2"
+  },
+  "entries": [
+    {
+      "id": "20261204-141415-hipx",
+      "title": "Hemedy",
+      "commanders": [
+        "Hemedy"
+      ],
+      "guild": {
+        "id": "2D6B8EAC-20C4-4B84-9A57-DE4EF4DEABE0",
+        "name": "Lulu",
+        "tag": "LULU"
+      },
+      "dateStart": "2026-12-04T22:14:15.000Z",
+      "dateEnd": "2026-12-04T22:46:46.287Z",
+      "dateLabel": "12/4/2026, 2:14:15 PM - 12/4/2026, 2:46:46 PM",
+      "url": "https://cherryblossom2016.github.io/GuildWars2logs-fights/?report=20261204-141415-hipx",
+      "publishedBy": "cherryblossom2016",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 23
+      }
+    }
+  ]
+}
